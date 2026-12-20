@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tobii — Projects</title>
+<meta name="description" content="Small tools and experiments by Tobii.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:#0a0a12;color:#e8e8f0;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;min-height:100vh}
+  .glow{position:fixed;inset:0;background:radial-gradient(600px 400px at 20% 0%,rgba(124,92,255,.25),transparent 60%),radial-gradient(500px 350px at 90% 100%,rgba(0,200,255,.15),transparent 60%);pointer-events:none}
+  main{position:relative;max-width:760px;margin:0 auto;padding:72px 24px 56px}
+  .badge{display:inline-block;padding:6px 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;font-size:13px;color:#b9b9d6;background:rgba(255,255,255,.04)}
+  h1{font-size:52px;line-height:1.08;margin:22px 0 14px;letter-spacing:-.5px}
+  h1 span{background:linear-gradient(90deg,#8b7bff,#38d6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .sub{color:#a7a7c2;font-size:17px;line-height:1.6;max-width:560px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:44px}
+  .card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:22px;transition:transform .25s ease,border-color .25s ease}
+  .card:hover{transform:translateY(-4px);border-color:rgba(139,123,255,.55)}
+  .card h2{font-size:18px;margin-bottom:8px}
+  .card p{color:#a7a7c2;font-size:14px;line-height:1.6}
+  .tags{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:11px;padding:4px 9px;border-radius:999px;background:rgba(139,123,255,.14);color:#c4baff}
+  footer{margin-top:52px;color:#6d6d8a;font-size:13px}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<main>
+  <span class="badge">senpaiii.is-a.dev</span>
+  <h1>Hi, I'm <span>Tobii</span>.<br>I build small tools.</h1>
+  <p class="sub">This is my corner for experiments — tiny apps, automation scripts and web toys I make while learning. Everything here is a work in progress, and that's the fun part.</p>
+  <section class="grid">
+    <article class="card">
+      <h2>Android Utilities</h2>
+      <p>Small quality-of-life tools for my phone — widgets, shortcuts and helpers that save a few taps every day.</p>
+      <div class="tags"><span class="tag">Android</span><span class="tag">Kotlin</span></div>
+    </article>
+    <article class="card">
+      <h2>Automation Scripts</h2>
+      <p>Scripts that handle repetitive tasks for me, from file housekeeping to scheduled reminders.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Node.js</span></div>
+    </article>
+    <article class="card">
+      <h2>Web Experiments</h2>
+      <p>One-page sites and UI ideas I try out to learn design — dark themes, smooth motion, clean layout.</p>
+      <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div>
+    </article>
+  </section>
+  <footer>Built by Tobii · More projects coming soon</footer>
+</main>
+</body>
+</html>
